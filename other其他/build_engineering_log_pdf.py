@@ -36,6 +36,7 @@ OUTPUT = Path(__file__).with_name("engineering-log.pdf")
 WIRING_IMAGE = ROOT / "schemes原理图" / "system-wiring.png"
 TEAM_PHOTO_DIR = ROOT / "t-photos团队照片"
 TEAM_PHOTO = TEAM_PHOTO_DIR / "team-official.jpg"
+SUN_PORTRAIT = TEAM_PHOTO_DIR / "sun-keming-portrait.jpg"
 FU_PORTRAIT = TEAM_PHOTO_DIR / "fu-jiuge-portrait.jpg"
 JING_PORTRAIT = TEAM_PHOTO_DIR / "jing-zicheng-portrait.jpg"
 JAPAN_AWARD_PHOTO = TEAM_PHOTO_DIR / "wro-2026-japan-invitational-gold.jpg"
@@ -232,11 +233,16 @@ story += [table([
 ], [4.3 * cm, 4.5 * cm, 8.9 * cm])]
 
 story += [p("教练 / Coach：薛源 / Xue Yuan——项目指导、安全审查、测试计划、技术文档与比赛准备 / Project guidance, safety review, test planning, technical documentation and competition preparation.", "CalloutCN")]
-if FU_PORTRAIT.exists() and JING_PORTRAIT.exists():
+if all(photo.exists() for photo in (SUN_PORTRAIT, FU_PORTRAIT, JING_PORTRAIT)):
+    portraits = (
+        (SUN_PORTRAIT, "孙可茗 / Sun Keming"),
+        (FU_PORTRAIT, "付久格 / Fu Jiuge"),
+        (JING_PORTRAIT, "荆梓诚 / Jing Zicheng"),
+    )
     portrait_table = Table([
-        [fit_image(FU_PORTRAIT, 4.1 * cm, 5.0 * cm), fit_image(JING_PORTRAIT, 4.1 * cm, 5.0 * cm)],
-        [p("付久格 / Fu Jiuge", "CaptionCN"), p("荆梓诚 / Jing Zicheng", "CaptionCN")],
-    ], colWidths=[7.7 * cm, 7.7 * cm], hAlign="CENTER")
+        [fit_image(photo, 4.1 * cm, 5.0 * cm) for photo, _ in portraits],
+        [p(label, "CaptionCN") for _, label in portraits],
+    ], colWidths=[5.13 * cm] * 3, hAlign="CENTER")
     portrait_table.setStyle(TableStyle([("ALIGN", (0, 0), (-1, 0), "CENTER")]))
     story += [Spacer(1, 0.38 * cm), portrait_table]
 story.append(PageBreak())

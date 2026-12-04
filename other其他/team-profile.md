@@ -14,9 +14,9 @@
 
 ## 成员照片 / Member Portraits
 
-| 付久格 / Fu Jiuge | 荆梓诚 / Jing Zicheng |
-|---|---|
-| <a href="../t-photos团队照片/fu-jiuge-portrait.jpg"><img src="../t-photos团队照片/fu-jiuge-portrait.jpg" alt="付久格单人照 / Fu Jiuge portrait" width="155"></a> | <a href="../t-photos团队照片/jing-zicheng-portrait.jpg"><img src="../t-photos团队照片/jing-zicheng-portrait.jpg" alt="荆梓诚单人照 / Jing Zicheng portrait" width="155"></a> |
+| 孙可茗 / Sun Keming | 付久格 / Fu Jiuge | 荆梓诚 / Jing Zicheng |
+|---|---|---|
+| <a href="../t-photos团队照片/sun-keming-portrait.jpg"><img src="../t-photos团队照片/sun-keming-portrait.jpg" alt="孙可茗单人照 / Sun Keming portrait" width="155"></a> | <a href="../t-photos团队照片/fu-jiuge-portrait.jpg"><img src="../t-photos团队照片/fu-jiuge-portrait.jpg" alt="付久格单人照 / Fu Jiuge portrait" width="155"></a> | <a href="../t-photos团队照片/jing-zicheng-portrait.jpg"><img src="../t-photos团队照片/jing-zicheng-portrait.jpg" alt="荆梓诚单人照 / Jing Zicheng portrait" width="155"></a> |
 
 ## 赛事成绩 / Competition Results
 

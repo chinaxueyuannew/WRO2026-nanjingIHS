@@ -29,9 +29,9 @@ See [`video视频/video.md`](video视频/video.md) for video details, local-file
 
 ### 队员单人照 / Member Portraits
 
-| 付久格 / Fu Jiuge | 荆梓诚 / Jing Zicheng |
-|---|---|
-| <a href="t-photos团队照片/fu-jiuge-portrait.jpg"><img src="t-photos团队照片/fu-jiuge-portrait.jpg" alt="付久格单人照 / Fu Jiuge portrait" width="155"></a> | <a href="t-photos团队照片/jing-zicheng-portrait.jpg"><img src="t-photos团队照片/jing-zicheng-portrait.jpg" alt="荆梓诚单人照 / Jing Zicheng portrait" width="155"></a> |
+| 孙可茗 / Sun Keming | 付久格 / Fu Jiuge | 荆梓诚 / Jing Zicheng |
+|---|---|---|
+| <a href="t-photos团队照片/sun-keming-portrait.jpg"><img src="t-photos团队照片/sun-keming-portrait.jpg" alt="孙可茗单人照 / Sun Keming portrait" width="155"></a> | <a href="t-photos团队照片/fu-jiuge-portrait.jpg"><img src="t-photos团队照片/fu-jiuge-portrait.jpg" alt="付久格单人照 / Fu Jiuge portrait" width="155"></a> | <a href="t-photos团队照片/jing-zicheng-portrait.jpg"><img src="t-photos团队照片/jing-zicheng-portrait.jpg" alt="荆梓诚单人照 / Jing Zicheng portrait" width="155"></a> |
 
 ### 本队赛事成绩 / IHS Competition Results
 
@@ -67,7 +67,7 @@ See [`video视频/video.md`](video视频/video.md) for video details, local-file
 | 接线与配电 / Wiring and distribution | 现行GPIO直控PNG/SVG、供电分支和映射表已入库 / Current direct-GPIO PNG/SVG, power branches and mapping table included | 实际GPIO line、PWM chip/channel、逻辑电平、额定值和支路电流待实物核验 / Actual GPIO lines, PWM chip/channels, logic levels, ratings and branch currents require physical verification |
 | 评分与工程日志 / Rubric and engineering log | 五维证据地图、缺失证据登记、双语PDF已入库 / Five-dimension map, gap register and bilingual PDF included | 实测后需更新PDF和签署 / PDF and sign-off require update after measurements |
 | 驾驶演示 / Driving demonstration | YouTube链接和87.07 MiB视频已入库 / YouTube link and 87.07 MiB video included | 拍摄日期、提交号和硬件对应表待补 / Date, commit and hardware mapping pending |
-| 团队材料 / Team materials | 仙林分校队员和分工已登记 / IHS roster and roles recorded | 已收录两张成员照和两场赛事合照 / Two individual portraits and two event photos included |
+| 团队材料 / Team materials | 仙林分校队员和分工已登记 / IHS roster and roles recorded | 已收录三张成员照和两场赛事合照 / Three individual portraits and two event photos included |
 | 车辆照片 / Vehicle photos | 比赛现场照片和六视图规范已入库 / Competition photo and six-view specification included | 标准六视图待补 / Standard six views pending |
 
 
@@ -271,7 +271,7 @@ Future commit messages should be traceable, for example `docs: add measured powe
 - [x] DXF、BOM、接线、风险、标定、测试和复现资料 / DXF, BOM, wiring, risk, calibration, test and reproduction materials.
 - [x] 2026五维评分地图、缺失证据登记和结构化双语工程日志PDF / 2026 five-dimension map, missing-evidence register and structured bilingual engineering-log PDF.
 - [x] Orange Pi GPIO/PWM安全输出层与现行PNG/SVG接线图 / Orange Pi GPIO/PWM safety-output layer and current PNG/SVG wiring diagram.
-- [x] 两场赛事合照和两张队员单人照 / Two competition photographs and two team member portraits.
+- [x] 两场赛事合照和三张队员单人照 / Two competition photographs and three team member portraits.
 - [ ] 补充车辆前、后、左、右、顶、底六视图 / Add front, rear, left, right, top and bottom vehicle views.
 - [ ] 补充全员趣味照 / Add an informal full-team photograph.
 - [ ] 在视频文档填写拍摄日期、提交号和硬件参数 / Add recording date, commit and hardware parameters to the video document.
