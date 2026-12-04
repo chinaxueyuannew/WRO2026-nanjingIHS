@@ -26,7 +26,7 @@ This register converts “pending” items into executable tasks. Filenames, met
 |---|---|---|---|
 | T-01 | 全员正式团队照 / Official all-member photo | `team-official.jpg` | 已有 / Present |
 | T-02 | 全员趣味团队照 / Informal all-member photo | `team-funny.jpg` | 待拍 / Pending |
-| T-03 | 仙林分校成员照片 / IHS member photos | 待提交 / Pending | 待补 / Pending |
+| T-03 | 仙林分校成员照片 / IHS member photos | [付久格](../t-photos团队照片/fu-jiuge-portrait.jpg)、[荆梓诚](../t-photos团队照片/jing-zicheng-portrait.jpg) | 两张已收录 / Two available |
 | T-04 | 制作过程原始照片 / Development process originals | `making-process-01...11` | 已有 / Present |
 
 ## C. 电气与动力 / Electrical and Power

@@ -158,6 +158,6 @@ A member who did not write the software must use only the repository to locate w
 | 负责人 / Owner | 核验内容 / Verification | 日期 / Date | 提交号/证据 / Commit or Evidence | 签名 / Sign-off |
 |---|---|---|---|---|
 | 孙可茗 / Sun Keming | 视觉、状态机、参数、软件版本 / Vision, state machine, parameters, software versions | | | |
-| 付久戈 / Fu Jiuge | 尺寸、机械图、转向、六视图 / Dimensions, mechanical drawings, steering, six views | | | |
-| 荆梓辰 / Jing Zichen | 型号、接线、电流、电压、保险、安全 / Models, wiring, current, voltage, fuse, safety | | | |
+| 付久格 / Fu Jiuge | 尺寸、机械图、转向、六视图 / Dimensions, mechanical drawings, steering, six views | | | |
+| 荆梓诚 / Jing Zicheng | 型号、接线、电流、电压、保险、安全 / Models, wiring, current, voltage, fuse, safety | | | |
 | 薛源 / Xue Yuan | 规则、视频、提交截止与总体验收 / Rules, video, deadline and final acceptance | | | |

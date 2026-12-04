@@ -79,6 +79,6 @@ A process watchdog does not prove stopping during a complete Linux or PWM freeze
 | 角色 / Role | 姓名 / Name | 日期 / Date | 结论 / Decision | 签字 / Signature |
 |---|---|---|---|---|
 | 程序 / Programming | 孙可茗 / Sun Keming | 待填 / Pending | 待填 / Pending | 待填 / Pending |
-| 结构 / Mechanical | 付久戈 / Fu Jiuge | 待填 / Pending | 待填 / Pending | 待填 / Pending |
-| 电子 / Electronics | 荆梓辰 / Jing Zichen | 待填 / Pending | 待填 / Pending | 待填 / Pending |
+| 结构 / Mechanical | 付久格 / Fu Jiuge | 待填 / Pending | 待填 / Pending | 待填 / Pending |
+| 电子 / Electronics | 荆梓诚 / Jing Zicheng | 待填 / Pending | 待填 / Pending | 待填 / Pending |
 | 教练 / Coach | 薛源 / Xue Yuan | 待填 / Pending | 待填 / Pending | 待填 / Pending |

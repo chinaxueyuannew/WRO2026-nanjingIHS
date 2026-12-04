@@ -4,7 +4,7 @@
 
 This repository documents the WRO 2026 Future Engineers project of the Nanjing Foreign Language School Xianlin Campus team. The BSSN project provides the baseline for the vehicle, software and testing documents.
 
-下方演示视频、比赛成绩和现场照片属于源项目。当前队伍资料见[团队介绍](other其他/team-profile.md)，源项目记录见[原始参考资料](other其他/bssn-reference/README.md)。
+下方演示视频和标注为「源项目」的材料来自南京博颂学校。仙林分校的参赛照片与成绩见本队赛事成绩一节。当前队伍资料见[团队介绍](other其他/team-profile.md)，源项目记录见[原始参考资料](other其他/bssn-reference/README.md)。
 
 ## 源项目演示视频 / Reference Driving Video
 
@@ -21,11 +21,23 @@ See [`video视频/video.md`](video视频/video.md) for video details, local-file
 | 姓名 / Name | 分工 / Role |
 |---|---|
 | 孙可茗 / Sun Keming | 程序 / Programming |
-| 付久戈 / Fu Jiuge | 结构 / Mechanical Structure |
-| 荆梓辰 / Jing Zichen | 电子 / Electronics |
+| 付久格 / Fu Jiuge | 结构 / Mechanical Structure |
+| 荆梓诚 / Jing Zicheng | 电子 / Electronics |
 | 薛源 / Xue Yuan | 教练 / Coach |
 
 [查看完整团队介绍 / Full team profile](other其他/team-profile.md)
+
+### 队员单人照 / Member Portraits
+
+| 付久格 / Fu Jiuge | 荆梓诚 / Jing Zicheng |
+|---|---|
+| <a href="t-photos团队照片/fu-jiuge-portrait.jpg"><img src="t-photos团队照片/fu-jiuge-portrait.jpg" alt="付久格单人照 / Fu Jiuge portrait" width="155"></a> | <a href="t-photos团队照片/jing-zicheng-portrait.jpg"><img src="t-photos团队照片/jing-zicheng-portrait.jpg" alt="荆梓诚单人照 / Jing Zicheng portrait" width="155"></a> |
+
+### 本队赛事成绩 / IHS Competition Results
+
+| 2026 WRO 日本邀请赛金奖 / Japan Invitational Gold Award | 2026 WRO 中国区选拔赛（北京站）季军 / China Selection Tournament (Beijing), Third Place |
+|---|---|
+| <a href="t-photos团队照片/wro-2026-japan-invitational-gold.jpg"><img src="t-photos团队照片/wro-2026-japan-invitational-gold.jpg" alt="日本邀请赛参赛合照 / Japan Invitational team photo" width="340"></a> | <a href="t-photos团队照片/wro-2026-beijing-third-place.jpg"><img src="t-photos团队照片/wro-2026-beijing-third-place.jpg" alt="北京站未来工程师无人驾驶季军颁奖合照 / Beijing Future Engineers third-place award photo" width="340"></a> |
 
 ## 源项目赛事与照片 / BSSN Competition and Photos
 
@@ -55,10 +67,9 @@ See [`video视频/video.md`](video视频/video.md) for video details, local-file
 | 接线与配电 / Wiring and distribution | 现行GPIO直控PNG/SVG、供电分支和映射表已入库 / Current direct-GPIO PNG/SVG, power branches and mapping table included | 实际GPIO line、PWM chip/channel、逻辑电平、额定值和支路电流待实物核验 / Actual GPIO lines, PWM chip/channels, logic levels, ratings and branch currents require physical verification |
 | 评分与工程日志 / Rubric and engineering log | 五维证据地图、缺失证据登记、双语PDF已入库 / Five-dimension map, gap register and bilingual PDF included | 实测后需更新PDF和签署 / PDF and sign-off require update after measurements |
 | 驾驶演示 / Driving demonstration | YouTube链接和87.07 MiB视频已入库 / YouTube link and 87.07 MiB video included | 拍摄日期、提交号和硬件对应表待补 / Date, commit and hardware mapping pending |
-| 团队材料 / Team materials | 仙林分校队员和分工已登记 / IHS roster and roles recorded | 仙林分校团队照和成员照待补 / IHS team and member photos pending |
+| 团队材料 / Team materials | 仙林分校队员和分工已登记 / IHS roster and roles recorded | 已收录两张成员照和两场赛事合照 / Two individual portraits and two event photos included |
 | 车辆照片 / Vehicle photos | 比赛现场照片和六视图规范已入库 / Competition photo and six-view specification included | 标准六视图待补 / Standard six views pending |
 
-![团队制作过程 / Team development process](t-photos团队照片/making-process-01-team-workshop.jpg)
 
 ## 1. 仓库导航 / Repository Navigation
 
@@ -260,7 +271,7 @@ Future commit messages should be traceable, for example `docs: add measured powe
 - [x] DXF、BOM、接线、风险、标定、测试和复现资料 / DXF, BOM, wiring, risk, calibration, test and reproduction materials.
 - [x] 2026五维评分地图、缺失证据登记和结构化双语工程日志PDF / 2026 five-dimension map, missing-evidence register and structured bilingual engineering-log PDF.
 - [x] Orange Pi GPIO/PWM安全输出层与现行PNG/SVG接线图 / Orange Pi GPIO/PWM safety-output layer and current PNG/SVG wiring diagram.
-- [x] 正式团队照、冠军照和比赛现场车辆照 / Official team, championship and competition-field vehicle photographs.
+- [x] 两场赛事合照和两张队员单人照 / Two competition photographs and two team member portraits.
 - [ ] 补充车辆前、后、左、右、顶、底六视图 / Add front, rear, left, right, top and bottom vehicle views.
 - [ ] 补充全员趣味照 / Add an informal full-team photograph.
 - [ ] 在视频文档填写拍摄日期、提交号和硬件参数 / Add recording date, commit and hardware parameters to the video document.
@@ -318,7 +329,7 @@ Future commit messages should be traceable, for example `docs: add measured powe
 ### 照片与视频 / Photographs and Video
 
 - [YouTube自动驾驶演示 / YouTube autonomous-driving demonstration](https://youtu.be/DJcxiJCEFdo) · [视频资料 / Video documentation](video视频/video.md)
-- [学校队旗 / School flag](t-photos团队照片/team-flag.jpg) · [正式团队照 / Official team photo](t-photos团队照片/team-official.jpg) · [冠军照 / Award photo](t-photos团队照片/award-beijing-champion.jpg) · [比赛车辆 / Competition vehicle](v-photos车辆照片/vehicle-competition-run.jpg)
+- [日本邀请赛金奖合照 / Japan Invitational Gold Award photograph](t-photos团队照片/wro-2026-japan-invitational-gold.jpg) · [北京站季军领奖照 / Beijing third-place award photograph](t-photos团队照片/wro-2026-beijing-third-place.jpg) · [比赛车辆 / Competition vehicle](v-photos车辆照片/vehicle-competition-run.jpg)
 - [制作过程照片 / Development-process photographs](t-photos团队照片/README.md) · [车辆照片要求 / Vehicle photograph requirements](v-photos车辆照片/README.md)
 
 ## 信息来源 / Sources

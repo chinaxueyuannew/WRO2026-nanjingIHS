@@ -8,11 +8,23 @@
 | 姓名 / Name | 分工 / Role |
 |---|---|
 | 孙可茗 / Sun Keming | 程序 / Programming |
-| 付久戈 / Fu Jiuge | 结构 / Mechanical Structure |
-| 荆梓辰 / Jing Zichen | 电子 / Electronics |
+| 付久格 / Fu Jiuge | 结构 / Mechanical Structure |
+| 荆梓诚 / Jing Zicheng | 电子 / Electronics |
 | 薛源 / Xue Yuan | 教练 / Coach |
 
-成员照片和个人介绍待补充。工程方案参考南京博颂学校项目。
+## 成员照片 / Member Portraits
+
+| 付久格 / Fu Jiuge | 荆梓诚 / Jing Zicheng |
+|---|---|
+| <a href="../t-photos团队照片/fu-jiuge-portrait.jpg"><img src="../t-photos团队照片/fu-jiuge-portrait.jpg" alt="付久格单人照 / Fu Jiuge portrait" width="155"></a> | <a href="../t-photos团队照片/jing-zicheng-portrait.jpg"><img src="../t-photos团队照片/jing-zicheng-portrait.jpg" alt="荆梓诚单人照 / Jing Zicheng portrait" width="155"></a> |
+
+## 赛事成绩 / Competition Results
+
+| 2026 WRO 日本邀请赛金奖 / Japan Invitational Gold Award | 2026 WRO 中国区选拔赛（北京站）季军 / China Selection Tournament (Beijing), Third Place |
+|---|---|
+| <a href="../t-photos团队照片/wro-2026-japan-invitational-gold.jpg"><img src="../t-photos团队照片/wro-2026-japan-invitational-gold.jpg" alt="日本邀请赛参赛合照 / Japan Invitational team photo" width="340"></a> | <a href="../t-photos团队照片/wro-2026-beijing-third-place.jpg"><img src="../t-photos团队照片/wro-2026-beijing-third-place.jpg" alt="北京站未来工程师无人驾驶季军颁奖合照 / Beijing Future Engineers third-place award photo" width="340"></a> |
+
+工程方案参考南京博颂学校项目。
 
 ## 协作方式 / Collaboration
 

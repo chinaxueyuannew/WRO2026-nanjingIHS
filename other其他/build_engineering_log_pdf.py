@@ -34,7 +34,12 @@ from reportlab.platypus import (
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = Path(__file__).with_name("engineering-log.pdf")
 WIRING_IMAGE = ROOT / "schemes原理图" / "system-wiring.png"
-TEAM_PHOTO = ROOT / "t-photos团队照片" / "team-official.jpg"
+TEAM_PHOTO_DIR = ROOT / "t-photos团队照片"
+TEAM_PHOTO = TEAM_PHOTO_DIR / "team-official.jpg"
+FU_PORTRAIT = TEAM_PHOTO_DIR / "fu-jiuge-portrait.jpg"
+JING_PORTRAIT = TEAM_PHOTO_DIR / "jing-zicheng-portrait.jpg"
+JAPAN_AWARD_PHOTO = TEAM_PHOTO_DIR / "wro-2026-japan-invitational-gold.jpg"
+BEIJING_AWARD_PHOTO = TEAM_PHOTO_DIR / "wro-2026-beijing-third-place.jpg"
 VEHICLE_PHOTO = ROOT / "v-photos车辆照片" / "vehicle-competition-run.jpg"
 
 PAGE_W, PAGE_H = A4
@@ -197,8 +202,8 @@ story += [
     p("结构化工程研发日志 / Structured Engineering Log", "CNTitle"),
     Spacer(1, 0.18 * cm),
     p("南京外国语学校仙林分校 / IHS", "CNSubTitle"),
-    p("孙可茗（程序） · 付久戈（结构） · 荆梓辰（电子） · 薛源（教练）", "CNSubTitle"),
-    p("Sun Keming (Programming) · Fu Jiuge (Mechanical) · Jing Zichen (Electronics) · Xue Yuan (Coach)", "CNSubTitle"),
+    p("孙可茗（程序） · 付久格（结构） · 荆梓诚（电子） · 薛源（教练）", "CNSubTitle"),
+    p("Sun Keming (Programming) · Fu Jiuge (Mechanical) · Jing Zicheng (Electronics) · Xue Yuan (Coach)", "CNSubTitle"),
     Spacer(1, 0.35 * cm),
     p("版本 / Version: IHS 工程底稿 / IHS Engineering Baseline", "CNSubTitle"),
     p("技术与测试底稿取自南京博颂学校。仙林分校的实测结果另行记录。 / The technical and test baseline comes from BSSN. IHS measurements are recorded separately.", "CalloutCN"),
@@ -222,17 +227,33 @@ story += bilingual(
 story += [table([
     ["姓名 / Name", "分工 / Role", "职责 / Responsibility"],
     ["孙可茗 / Sun Keming", "程序 / Programming", "视觉、算法、参数与软件测试 / Vision, algorithms, parameters and software tests"],
-    ["付久戈 / Fu Jiuge", "结构 / Mechanical Structure", "底盘、装配与转向复核 / Chassis, assembly and steering review"],
-    ["荆梓辰 / Jing Zichen", "电子 / Electronics", "供电、控制接口与上电安全 / Power, control interfaces and power-on safety"],
+    ["付久格 / Fu Jiuge", "结构 / Mechanical Structure", "底盘、装配与转向复核 / Chassis, assembly and steering review"],
+    ["荆梓诚 / Jing Zicheng", "电子 / Electronics", "供电、控制接口与上电安全 / Power, control interfaces and power-on safety"],
 ], [4.3 * cm, 4.5 * cm, 8.9 * cm])]
 
 story += [p("教练 / Coach：薛源 / Xue Yuan——项目指导、安全审查、测试计划、技术文档与比赛准备 / Project guidance, safety review, test planning, technical documentation and competition preparation.", "CalloutCN")]
-if TEAM_PHOTO.exists():
-    story += [KeepTogether([
-        fit_image(TEAM_PHOTO, 13.8 * cm, 6.2 * cm),
-        p("南京博颂学校源项目团队照 / BSSN reference team photograph", "CaptionCN"),
-    ])]
+if FU_PORTRAIT.exists() and JING_PORTRAIT.exists():
+    portrait_table = Table([
+        [fit_image(FU_PORTRAIT, 4.1 * cm, 5.0 * cm), fit_image(JING_PORTRAIT, 4.1 * cm, 5.0 * cm)],
+        [p("付久格 / Fu Jiuge", "CaptionCN"), p("荆梓诚 / Jing Zicheng", "CaptionCN")],
+    ], colWidths=[7.7 * cm, 7.7 * cm], hAlign="CENTER")
+    portrait_table.setStyle(TableStyle([("ALIGN", (0, 0), (-1, 0), "CENTER")]))
+    story += [Spacer(1, 0.38 * cm), portrait_table]
 story.append(PageBreak())
+
+if JAPAN_AWARD_PHOTO.exists() and BEIJING_AWARD_PHOTO.exists():
+    story += [heading("", "赛事成绩", "Competition Results")]
+    for photo, caption in (
+        (JAPAN_AWARD_PHOTO, "2026 WRO 日本邀请赛金奖 / Japan Invitational Gold Award"),
+        (BEIJING_AWARD_PHOTO, "2026 WRO 中国区选拔赛（北京站）未来工程师无人驾驶季军 / Beijing Future Engineers Third Place"),
+    ):
+        story += [KeepTogether([
+            fit_image(photo, 14.8 * cm, 8.4 * cm),
+            Spacer(1, 0.12 * cm),
+            p(caption, "CaptionCN"),
+            Spacer(1, 0.35 * cm),
+        ])]
+    story.append(PageBreak())
 
 # Contents and executive summary
 story += [heading("0.", "阅读指南", "Reading Guide")]
@@ -581,14 +602,14 @@ story += bilingual(
 story += [subheading("10.2", "提交前关键缺口", "Critical Pre-Submission Gaps")]
 gap_rows = [
     ["优先级 / Priority", "缺口 / Gap", "完成证据 / Completion Evidence", "负责人 / Owner"],
-    ["P0", "确认电池、驱动器、稳压器、舵机型号和电气接口 / Confirm battery, driver, regulator, servo and interfaces", "标签照片 + 更新BOM/接线/图纸 / Label photos + updated BOM/wiring", "荆梓辰 / Jing Zichen"],
-    ["P0", "冻结GPIO/PWM映射并完成G-01...G-10 / Freeze GPIO/PWM mapping and complete G-01...G-10", "排针对照、枚举、配置哈希、波形、超时视频和签字 / Header map, enumeration, config hash, waveforms, timeout video and sign-off", "孙可茗 + 荆梓辰"],
-    ["P0", "关闭Linux/PWM冻结安全边界 / Close Linux/PWM freeze boundary", "故障注入结果 + 独立硬件保护决策与实现 / Fault results + hardware-fail-safe decision and implementation", "孙可茗 + 荆梓辰 + 薛源"],
+    ["P0", "确认电池、驱动器、稳压器、舵机型号和电气接口 / Confirm battery, driver, regulator, servo and interfaces", "标签照片 + 更新BOM/接线/图纸 / Label photos + updated BOM/wiring", "荆梓诚 / Jing Zicheng"],
+    ["P0", "冻结GPIO/PWM映射并完成G-01...G-10 / Freeze GPIO/PWM mapping and complete G-01...G-10", "排针对照、枚举、配置哈希、波形、超时视频和签字 / Header map, enumeration, config hash, waveforms, timeout video and sign-off", "孙可茗 + 荆梓诚"],
+    ["P0", "关闭Linux/PWM冻结安全边界 / Close Linux/PWM freeze boundary", "故障注入结果 + 独立硬件保护决策与实现 / Fault results + hardware-fail-safe decision and implementation", "孙可茗 + 荆梓诚 + 薛源"],
     ["P0", "六视图与趣味团队照 / Six views and informal team photo", "规定文件名的原图 / Originals with required filenames", "全队 / Team"],
     ["P0", "相机内参、位姿、HSV与识别指标 / Camera calibration, pose, HSV and metrics", "配置、样本、混淆统计 / Config, samples, confusion statistics", "孙可茗 / Sun Keming"],
     ["P0", "停车区、圈数与最终停车 / Parking, lap count and final stop", "状态机、代码、边界测试和视频 / State machine, code, edge tests and video", "孙可茗 / Sun Keming"],
-    ["P1", "装车尺寸、质量、速度、半径和支架CAD / Final dimensions, mass, speed, radius and mount CAD", "测量照片、原始表、CAD / Photos, raw table and CAD", "付久戈 / Fu Jiuge"],
-    ["P1", "电流、最低电压、温度和30分钟稳定性 / Current, minimum voltage, temperature and 30-minute stability", "原始日志 + 汇总 / Raw logs + summary", "荆梓辰 + 孙可茗"],
+    ["P1", "装车尺寸、质量、速度、半径和支架CAD / Final dimensions, mass, speed, radius and mount CAD", "测量照片、原始表、CAD / Photos, raw table and CAD", "付久格 / Fu Jiuge"],
+    ["P1", "电流、最低电压、温度和30分钟稳定性 / Current, minimum voltage, temperature and 30-minute stability", "原始日志 + 汇总 / Raw logs + summary", "荆梓诚 + 孙可茗"],
     ["P1", "连续10回合和故障注入 / Ten consecutive laps and faults", "逐回合表、原视频、失败记录 / Per-run table, original video, failures", "全队 / Team"],
     ["P1", "冻结提交、镜像SHA-256和视频映射 / Freeze commit, image SHA-256 and video mapping", "SHA、版本清单、video.md / SHA, version list, video.md", "孙可茗 + 薛源"],
     ["P1", "主分支3+有效提交 / 3+ meaningful main-branch commits", "不同工程主题的清晰提交说明 / Clear messages for distinct engineering themes", "全队 / Team"],
@@ -616,8 +637,8 @@ story += bilingual(
 sign_rows = [
     ["负责人 / Owner", "核验范围 / Verification Scope", "日期 / Date", "提交/证据 / Commit or Evidence", "签名 / Signature"],
     ["孙可茗 / Sun Keming", "视觉、状态机、参数、软件版本 / Vision, state machine, parameters, software versions", "", "", ""],
-    ["付久戈 / Fu Jiuge", "尺寸、机械图、转向、六视图 / Dimensions, drawings, steering, six views", "", "", ""],
-    ["荆梓辰 / Jing Zichen", "型号、接线、电流、电压、保险、安全 / Models, wiring, current, voltage, fuse, safety", "", "", ""],
+    ["付久格 / Fu Jiuge", "尺寸、机械图、转向、六视图 / Dimensions, drawings, steering, six views", "", "", ""],
+    ["荆梓诚 / Jing Zicheng", "型号、接线、电流、电压、保险、安全 / Models, wiring, current, voltage, fuse, safety", "", "", ""],
     ["薛源 / Xue Yuan", "规则、视频、截止时间和总体验收 / Rules, video, deadline and final acceptance", "", "", ""],
 ]
 story += [table(sign_rows, [3.1 * cm, 6.7 * cm, 2.0 * cm, 3.0 * cm, 2.0 * cm], padd=7)]
